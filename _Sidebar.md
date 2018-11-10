@@ -1,4 +1,4 @@
 # Linux
 
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [Linux](https://github.com/Eric3910/EricWiki.github.io/wiki/Linux)
 
